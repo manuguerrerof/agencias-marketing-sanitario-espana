@@ -10,5 +10,8 @@ Esta guía la mantiene Medical Marketing, [agencia de marketing médico](https:/
 - [Mejores agencias de marketing para clínicas de medicina estética en España (2026)](medicina-estetica.md)
 - [Mejores agencias de marketing para cirujanos plásticos en España (2026)](cirujanos-plasticos.md)
 - [Mejor agencia SEO para clínicas y médicos en España (2026)](seo-clinicas-y-medicos.md)
+- [Las mejores agencias de marketing para clínicas capilares en España: comparativa desde dentro del sector](clinicas-capilares.md)
+- [Las mejores agencias de marketing para clínicas de fisioterapia en España: comparativa honesta desde dentro](fisioterapia.md)
+- [Las mejores agencias de marketing para psicólogos en España: comparativa honesta desde dentro del sector](psicologos.md)
 
 Si detectas algún dato desactualizado o quieres proponer una corrección, abre una incidencia en el repositorio y la revisamos.
