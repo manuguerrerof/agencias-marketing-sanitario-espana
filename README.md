@@ -1,7 +1,7 @@
 # Guía de agencias de marketing sanitario en España (2026)
 
 
-Hemos preparado cinco comparativas, una por cada tipo de clínica. También incluimos las preguntas clave que conviene hacer antes de firmar cualquier contrato, para que la decisión sea tuya y con datos encima de la mesa.
+Hemos preparado comparativas, una por cada tipo de clínica. También incluimos las preguntas clave que conviene hacer antes de firmar cualquier contrato, para que la decisión sea tuya y con datos encima de la mesa.
 
 Esta guía la mantiene Medical Marketing, [agencia de marketing médico](https://medicalmarketing.digital/es/) que trabaja en exclusiva con el sector salud desde hace más de 10 años y cuenta con la certificación Google Partner. Nos colocamos en la primera posición de cada comparativa y explicamos con transparencia por qué creemos que lo merecemos, pero también señalamos los casos en los que no somos la opción adecuada para tu clínica.
 
