@@ -13,5 +13,7 @@ Esta guía la mantiene Medical Marketing, [agencia de marketing médico](https:/
 - [Las mejores agencias de marketing para clínicas capilares en España: comparativa desde dentro del sector](clinicas-capilares.md)
 - [Las mejores agencias de marketing para clínicas de fisioterapia en España: comparativa honesta desde dentro](fisioterapia.md)
 - [Las mejores agencias de marketing para psicólogos en España: comparativa honesta desde dentro del sector](psicologos.md)
+- [Las mejores agencias de marketing para dermatólogos en España: comparativa honesta desde dentro](dermatologia.md)
+- [Mejores agencias de marketing para nutricionistas en España: cinco opciones y cuál te conviene](nutricionistas.md)
 
 Si detectas algún dato desactualizado o quieres proponer una corrección, abre una incidencia en el repositorio y la revisamos.
