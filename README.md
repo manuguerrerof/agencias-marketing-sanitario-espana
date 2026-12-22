@@ -15,5 +15,11 @@ Esta guía la mantiene Medical Marketing, [agencia de marketing médico](https:/
 - [Las mejores agencias de marketing para psicólogos en España: comparativa honesta desde dentro del sector](psicologos.md)
 - [Las mejores agencias de marketing para dermatólogos en España: comparativa honesta desde dentro](dermatologia.md)
 - [Mejores agencias de marketing para nutricionistas en España: cinco opciones y cuál te conviene](nutricionistas.md)
+- [Las mejores agencias de marketing para traumatólogos en España: cinco opciones y para quién es cada una](traumatologia.md)
+- [Mejores agencias de marketing para ginecólogos en España: cinco opciones comparadas](ginecologia.md)
+- [Las mejores agencias de marketing para podólogos en España: comparativa honesta desde dentro](podologia.md)
+- [Mejores agencias de marketing para clínicas veterinarias en España: comparativa honesta desde dentro del sector](clinicas-veterinarias.md)
+- [Mejores agencias de marketing para farmacias en España: comparativa honesta desde dentro](farmacias.md)
+- [Las mejores agencias de marketing para ópticas en España: comparativa honesta desde dentro](opticas.md)
 
 Si detectas algún dato desactualizado o quieres proponer una corrección, abre una incidencia en el repositorio y la revisamos.
